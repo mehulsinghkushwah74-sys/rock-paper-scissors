@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main id="main">
+        <div id="heading">
+            <h1>ROCK PAPER SCISSOR</h1>
+        </div>
+        <div class="score-board">
+            <div class="box" id="userboard">
+                <div class="hey">
+                    <div class="image">
+                        <img src="user.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h1>YOU</h1>
+                        <p>Gamer Avatar</p>
+                    </div>
+                </div>
+                <h1 id="userscore" class="score">0</h1>
+            </div>
+            <div class="vs">
+                <h1>VS</h1>
+            </div>
+            <div class="box" id="compboard">
+                <h1 id="compscore" class="score">0</h1>
+                <div class="hey">
+                    <div class="info">
+                        <h1>COMP</h1>
+                        <p>computer</p>
+                    </div>
+                    <div class="image">
+                        <img src="computer.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="card selrock">
+                <div class="card-image">
+                    <img src="rock.png" alt="">
+                    <h1>ROCK</h1>
+                </div>
+                <h1 class="select" id="rock">SELECT</h1>
+            </div>
+            <div class="card  selpaper">
+                <div class="card-image">
+                    <img src="paper.png" alt="">
+                    <h1>PAPER</h1>
+                </div>
+                <h1 class="select" id="paper">SELECT</h1>
+            </div>
+            <div class="card selscissor">
+                <div class="card-image">
+                    <img src="scissor.png" alt="">
+                    <h1>SCISSOR</h1>
+                </div>
+                <h1 class="select" id="scissor">SELECT</h1>
+            </div>
+        </div>
+        <div class="text">
+            <div class="result fol">
+                START!
+            </div>
+            <div class="playagain fol">
+                PLAYAGAIN!
+            </div>
+            <div class="reset fol">
+                RESET SCORE
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
